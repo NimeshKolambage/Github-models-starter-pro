@@ -23,7 +23,7 @@ let conversationHistory = [
 ];
 
 async function startChatbot() {
-  console.log("\n AI Coding Assistant Started (Type 'exit' to quit)\n");
+  console.log("\n AI Coding Assistant Started ('exit' to quit)\n");
 
   const chat = () => {
     rl.question("User: ", async (userInput) => {
